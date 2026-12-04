@@ -55,6 +55,8 @@ I enjoy solving complex problems, developing data-driven solutions, building AI-
 **Core competencies:**  
 SQL · Machine Learning · Predictive Modelling · EDA · Feature Engineering · Statistical Analysis · Data Pipelines · ETL/ELT · RAG · Vector Search · AI Agents
 
+</br>
+
 ### ☁️ Cloud Engineering & DevOps
 
 <p>
@@ -73,6 +75,8 @@ App Service · Azure SQL Database · Blob Storage · Key Vault · Application In
 **Core competencies:**  
 CI/CD · Containerization · Cloud Deployment · Monitoring · Agile/Scrum
 
+</br>
+
 ### 💻 Software Development
 
 <p>
@@ -89,31 +93,6 @@ CI/CD · Containerization · Cloud Deployment · Monitoring · Agile/Scrum
 **Core competencies:**  
 Backend Development · REST APIs · Database Integration · Layered Architecture · JWT Authentication
 
-## 🚀 Featured Projects
-
-### 🤖 [DataDoc – AI-Powered Research Assistant](https://github.com/AlinaSkultecka/DataDoc)
-
-An AI research assistant designed to automate the retrieval, filtering, and synthesis of scientific literature using retrieval-augmented generation and agentic workflows.
-
-**Tech stack:** Python, LangChain, LangGraph, OpenAI API, Pinecone, RAG
-
-### ☁️ [Blog Platform – Cloud-Deployed REST API](https://github.com/AlinaSkultecka/WebAPI_Blog_Website)
-
-A secure backend application for managing users, blog posts, and comments, featuring JWT authentication, database integration, cloud deployment, and automated CI/CD.
-
-**Tech stack:** C#, ASP.NET Core, EF Core, SQL Server, Azure App Service, Azure SQL, Key Vault, GitHub Actions
-
-### 🚋 Predictive Maintenance – Industrial Machine Learning
-
-Developing a predictive maintenance model to forecast tram door failures using industrial telemetry and maintenance data at Göteborgs Spårvägar.
-
-**Focus:** Python, R, Data Processing, Feature Engineering, Machine Learning
-
-### 📚 [Published Scientific Research](https://www.sciencedirect.com/science/article/pii/S2589936824000240)
-
-Population-based research investigating the association between alcohol consumption and metabolic syndrome in Sweden, conducted in collaboration with the University of Gothenburg.
-
-Contributed to study conceptualization, methodology development, statistical analysis, and scientific writing.
 
 **Tools:** R, Stata, Logistic Regression, Biostatistics, Data Visualization
 

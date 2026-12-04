@@ -23,16 +23,7 @@
 
 My background combines data science, scientific research, cloud engineering, and software development, with a strong foundation in statistics and analytical problem-solving.
 
-I am currently working as a Data Science & Data Engineering Intern at Göteborgs Spårvägar while studying .NET Cloud Development at IT-Högskolan in Gothenburg, Sweden.
-
 I enjoy solving complex problems, developing data-driven solutions, building AI-powered applications, and deploying software using modern cloud and container technologies.
-
-- 🔭 Developing predictive maintenance models using industrial telemetry and maintenance data.
-- 🤖 Building AI-powered applications with LLMs, RAG, and agentic workflows.
-- ☁️ Microsoft Certified: Azure Fundamentals (AZ-900).
-- 🎓 MSc graduate with a background in healthcare and scientific research.
-- 📊 Published scientific research involving statistical modelling and data analysis.
-- 🌱 Continuously developing my skills in data engineering, machine learning, cloud architecture, and DevOps.
 
 ## 🛠️ Technical Skills
 
@@ -53,7 +44,7 @@ I enjoy solving complex problems, developing data-driven solutions, building AI-
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 **Core competencies:**  
-SQL · Machine Learning · Predictive Modelling · EDA · Feature Engineering · Statistical Analysis · Data Pipelines · ETL/ELT · RAG · Vector Search · AI Agents
+SQL · Machine Learning · EDA · Feature Engineering · Statistical Analysis · Data Pipelines · ETL/ELT · RAG · Vector Search · AI Agents
 
 </br>
 
@@ -92,9 +83,6 @@ CI/CD · Containerization · Cloud Deployment · Monitoring · Agile/Scrum
 
 **Core competencies:**  
 Backend Development · REST APIs · Database Integration · Layered Architecture · JWT Authentication
-
-
-**Tools:** R, Stata, Logistic Regression, Biostatistics, Data Visualization
 
 
 

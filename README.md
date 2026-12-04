@@ -1,79 +1,125 @@
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Welcome%20to%20my%20GitHub&fontSize=40&section=header" />
+</div>
+
+<h1 align="center">👋 Hi, I'm Alina</h1>
+
+<h3 align="center">
+  Data Engineering | AI/ML | Cloud Engineering | Software Development
+</h3>
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Welcome,%20to%20my%20GitHub&section=header"/>
+  <a href="https://skultecka.se/">
+    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/alina-skultecka/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Microsoft_Certified-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
-<h3 align="left">👋 Hi, I'm Alina</h3>
+## 👩‍💻 About Me
 
-<h4 align="left">
-  A .NET Cloud Development student with a background in healthcare and research
-</h4>
+My background combines data science, scientific research, cloud engineering, and software development, with a strong foundation in statistics and analytical problem-solving.
 
-<p align="left">
-  I am currently studying .NET Cloud Development and building my skills in
-  C#, ASP.NET Core, Azure, Python, databases, and CI/CD.
-  My background in healthcare and data-driven research helps me think analytically
-  and solve problems in a structured way.
+I am currently working as a Data Science & Data Engineering Intern at Göteborgs Spårvägar while studying .NET Cloud Development at IT-Högskolan in Gothenburg, Sweden.
+
+I enjoy solving complex problems, developing data-driven solutions, building AI-powered applications, and deploying software using modern cloud and container technologies.
+
+- 🔭 Developing predictive maintenance models using industrial telemetry and maintenance data.
+- 🤖 Building AI-powered applications with LLMs, RAG, and agentic workflows.
+- ☁️ Microsoft Certified: Azure Fundamentals (AZ-900).
+- 🎓 MSc graduate with a background in healthcare and scientific research.
+- 📊 Published scientific research involving statistical modelling and data analysis.
+- 🌱 Continuously developing my skills in data engineering, machine learning, cloud architecture, and DevOps.
+
+## 🛠️ Technical Skills
+
+### 📊 Data Engineering & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,r,mysql,sklearn" />
 </p>
 
-<p align="left">
-  I enjoy learning how to build cloud-based applications, work with APIs,
-  connect applications to databases, and deploy solutions using Azure services.
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Stata](https://img.shields.io/badge/Stata-1A5F91?style=flat-square)
+![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+
+**Core competencies:**  
+SQL · Machine Learning · Predictive Modelling · EDA · Feature Engineering · Statistical Analysis · Data Pipelines · ETL/ELT · RAG · Vector Search · AI Agents
+
+### ☁️ Cloud Engineering & DevOps
+
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,aws,docker,kubernetes,githubactions,git,linux" />
 </p>
 
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 
-<h3 align="left">🛠️ Languages and Tools:</h3>
-<p align="left" style="line-height: 3;">
+**Azure services:**  
+App Service · Azure SQL Database · Blob Storage · Key Vault · Application Insights · Managed Identity · RBAC
 
-  <!-- C# -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/>
+**Core competencies:**  
+CI/CD · Containerization · Cloud Deployment · Monitoring · Agile/Scrum
 
-  <!-- .NET -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/>
+### 💻 Software Development
 
-  <!-- SQL Server -->
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/>
-
-  <!-- Python -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-
-  <!-- RStudio -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rstudio/rstudio-original.svg" alt="rstudio" width="40" height="40"/>
-
-  <!-- HTML -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html" width="40" height="40"/>
-
-  <!-- CSS -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css" width="40" height="40"/>
-
-  <!-- JavaScript -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-
-  <!-- TypeScript -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-
-  <!-- React -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-
-<br/>
-  <!-- Git -->
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-
-  <!-- VS Code -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/>
-
-  <!-- Visual Studio -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg" alt="visualstudio" width="40" height="40"/>
-
-  <!-- PyCharm -->
-  <img src="https://resources.jetbrains.com/storage/products/pycharm/img/meta/pycharm_logo_300x300.png" alt="pycharm" width="40" height="40"/>
-
-  <!-- MongoDB -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40"/>
-
-  <!-- Postman -->
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/>
-
-  <!-- Swagger -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" alt="swagger" width="40" height="40"/>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,react,js,ts,html,css,mongodb" />
 </p>
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+
+**Core competencies:**  
+Backend Development · REST APIs · Database Integration · Layered Architecture · JWT Authentication
+
+## 🚀 Featured Projects
+
+### 🤖 [DataDoc – AI-Powered Research Assistant](https://github.com/AlinaSkultecka/DataDoc)
+
+An AI research assistant designed to automate the retrieval, filtering, and synthesis of scientific literature using retrieval-augmented generation and agentic workflows.
+
+**Tech stack:** Python, LangChain, LangGraph, OpenAI API, Pinecone, RAG
+
+### ☁️ [Blog Platform – Cloud-Deployed REST API](https://github.com/AlinaSkultecka/WebAPI_Blog_Website)
+
+A secure backend application for managing users, blog posts, and comments, featuring JWT authentication, database integration, cloud deployment, and automated CI/CD.
+
+**Tech stack:** C#, ASP.NET Core, EF Core, SQL Server, Azure App Service, Azure SQL, Key Vault, GitHub Actions
+
+### 🚋 Predictive Maintenance – Industrial Machine Learning
+
+Developing a predictive maintenance model to forecast tram door failures using industrial telemetry and maintenance data at Göteborgs Spårvägar.
+
+**Focus:** Python, R, Data Processing, Feature Engineering, Machine Learning
+
+### 📚 [Published Scientific Research](https://www.sciencedirect.com/science/article/pii/S2589936824000240)
+
+Population-based research investigating the association between alcohol consumption and metabolic syndrome in Sweden, conducted in collaboration with the University of Gothenburg.
+
+Contributed to study conceptualization, methodology development, statistical analysis, and scientific writing.
+
+**Tools:** R, Stata, Logistic Regression, Biostatistics, Data Visualization
+
+
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&section=footer"/>
+</div>
+
